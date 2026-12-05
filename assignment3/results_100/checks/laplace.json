@@ -1,0 +1,312 @@
+[
+  {
+    "check": "Zero noise preserves input checksum",
+    "expected": "23970bb7af28e21b77aebd6a8687be66a6fee77592918fdcbd474a0a62e5cae4",
+    "observed": "23970bb7af28e21b77aebd6a8687be66a6fee77592918fdcbd474a0a62e5cae4",
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Reject negative and non-finite noise scales",
+    "expected": 3,
+    "observed": 3,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 residual mean",
+    "expected": 0,
+    "observed": -8.014101202634554e-05,
+    "tolerance": 0.0007290148043997554,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 mean absolute residual",
+    "expected": 0.05,
+    "observed": 0.04998656272657455,
+    "tolerance": 0.0015,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 residual variance",
+    "expected": 0.005000000000000001,
+    "observed": 0.00499045835627708,
+    "tolerance": 0.00030000000000000003,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 tail fraction",
+    "expected": 0.1353352832366127,
+    "observed": 0.13641156462585033,
+    "tolerance": 0.01,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 neighboring pixel correlation",
+    "expected": 0,
+    "observed": -0.0002628356794771143,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 across-image correlation",
+    "expected": 0,
+    "observed": 0.004874175569365864,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 out-of-range fraction on boundary pixels",
+    "expected": 0.5000000010305768,
+    "observed": 0.4989030612244898,
+    "tolerance": 0.015,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 reproducible after regeneration",
+    "expected": "69fd2e8e998f6d70d8c6c051c066c2ffc1ff0855fea0ea6d1a5f118c3c1d7237",
+    "observed": "69fd2e8e998f6d70d8c6c051c066c2ffc1ff0855fea0ea6d1a5f118c3c1d7237",
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.05 independent seed and distinct examples",
+    "expected": [
+      false,
+      false
+    ],
+    "observed": [
+      false,
+      false
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 residual mean",
+    "expected": 0,
+    "observed": -0.000940226491458227,
+    "tolerance": 0.0021870444131992664,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 mean absolute residual",
+    "expected": 0.15,
+    "observed": 0.149497641422445,
+    "tolerance": 0.0045,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 residual variance",
+    "expected": 0.045,
+    "observed": 0.04478604543984822,
+    "tolerance": 0.0026999999999999997,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 tail fraction",
+    "expected": 0.1353352832366127,
+    "observed": 0.13541241496598638,
+    "tolerance": 0.01,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 neighboring pixel correlation",
+    "expected": 0,
+    "observed": 0.002800980956026782,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 across-image correlation",
+    "expected": 0,
+    "observed": -0.0012556915051201239,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 out-of-range fraction on boundary pixels",
+    "expected": 0.5006363169006699,
+    "observed": 0.4985841836734694,
+    "tolerance": 0.015,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 reproducible after regeneration",
+    "expected": "410bc20a4cce32beacb39ffe8bfef54e244cf9e30b6dbda33dbbb5e2a40abd39",
+    "observed": "410bc20a4cce32beacb39ffe8bfef54e244cf9e30b6dbda33dbbb5e2a40abd39",
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.15 independent seed and distinct examples",
+    "expected": [
+      false,
+      false
+    ],
+    "observed": [
+      false,
+      false
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 residual mean",
+    "expected": 0,
+    "observed": 9.930958435456165e-05,
+    "tolerance": 0.004374088826398533,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 mean absolute residual",
+    "expected": 0.3,
+    "observed": 0.30073050595645556,
+    "tolerance": 0.009,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 residual variance",
+    "expected": 0.18,
+    "observed": 0.18100393710541332,
+    "tolerance": 0.010799999999999999,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 tail fraction",
+    "expected": 0.1353352832366127,
+    "observed": 0.1357015306122449,
+    "tolerance": 0.01,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 neighboring pixel correlation",
+    "expected": 0,
+    "observed": -0.0013911103752143976,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 across-image correlation",
+    "expected": 0,
+    "observed": -0.0019212094474043567,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 out-of-range fraction on boundary pixels",
+    "expected": 0.5178369966736261,
+    "observed": 0.5174234693877551,
+    "tolerance": 0.015,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 reproducible after regeneration",
+    "expected": "ace09903275008e978246dd05f76d6bcd15160191b6c7eed8ad44614e2889983",
+    "observed": "ace09903275008e978246dd05f76d6bcd15160191b6c7eed8ad44614e2889983",
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.3 independent seed and distinct examples",
+    "expected": [
+      false,
+      false
+    ],
+    "observed": [
+      false,
+      false
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 residual mean",
+    "expected": 0,
+    "observed": 5.614335082027309e-06,
+    "tolerance": 0.008748177652797066,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 mean absolute residual",
+    "expected": 0.6,
+    "observed": 0.6006765830671922,
+    "tolerance": 0.018,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 residual variance",
+    "expected": 0.72,
+    "observed": 0.7223455261239211,
+    "tolerance": 0.043199999999999995,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 tail fraction",
+    "expected": 0.1353352832366127,
+    "observed": 0.13582482993197278,
+    "tolerance": 0.01,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 neighboring pixel correlation",
+    "expected": 0,
+    "observed": -0.0011040027483035211,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 across-image correlation",
+    "expected": 0,
+    "observed": 0.003010587449010903,
+    "tolerance": 0.03,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 out-of-range fraction on boundary pixels",
+    "expected": 0.5944378014187809,
+    "observed": 0.5947831632653061,
+    "tolerance": 0.015,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 reproducible after regeneration",
+    "expected": "64a4ed00efd81e6d72cf2e726f69f528bb170a5cbff888201f77178bd6e475e1",
+    "observed": "64a4ed00efd81e6d72cf2e726f69f528bb170a5cbff888201f77178bd6e475e1",
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "b=0.6 independent seed and distinct examples",
+    "expected": [
+      false,
+      false
+    ],
+    "observed": [
+      false,
+      false
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Clean array preserved after positive-noise runs",
+    "expected": "23970bb7af28e21b77aebd6a8687be66a6fee77592918fdcbd474a0a62e5cae4",
+    "observed": "23970bb7af28e21b77aebd6a8687be66a6fee77592918fdcbd474a0a62e5cae4",
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Ten-round zero-noise parameters and full metrics",
+    "expected": [
+      0.0,
+      true
+    ],
+    "observed": [
+      0.0,
+      true
+    ],
+    "tolerance": null,
+    "passed": true
+  }
+]

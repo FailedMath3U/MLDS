@@ -1,0 +1,158 @@
+{
+  "seeds": [
+    1668
+  ],
+  "rounds": 100,
+  "targets": [
+    {
+      "role": "clean",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 10,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.0,
+          "backend": "serial"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_serial_m10_e5_b0/last.pt",
+      "sha256": "7d4fc6cc5840471749d545c817839d76ecfb35b797460f088e9aba971b2656d3",
+      "validation_accuracy": 0.5448727953800531
+    },
+    {
+      "role": "ray",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 4,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.0,
+          "backend": "ray"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_ray_m4_e5_b0/last.pt",
+      "sha256": "99951afe1a0c2002824e821c17b5acb07dcbce70b27c09e9f5895fc5816bff18",
+      "validation_accuracy": 0.5206805056968941
+    },
+    {
+      "role": "noise",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 10,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.0,
+          "backend": "serial"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_serial_m10_e5_b0/last.pt",
+      "sha256": "7d4fc6cc5840471749d545c817839d76ecfb35b797460f088e9aba971b2656d3",
+      "validation_accuracy": 0.5448727953800531
+    },
+    {
+      "role": "noise",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 10,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.05,
+          "backend": "serial"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_serial_m10_e5_b0.05/last.pt",
+      "sha256": "5dc998ca52568f884d4359e7fee9e704d4de18627b1fa5431e82cdeb1bf44ddf",
+      "validation_accuracy": 0.5433120024972686
+    },
+    {
+      "role": "noise",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 10,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.15,
+          "backend": "serial"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_serial_m10_e5_b0.15/last.pt",
+      "sha256": "5d8e73411e95e35b478d9e76692b501f4c004df26edfc28ecf4d0873adaffe85",
+      "validation_accuracy": 0.5553301076947089
+    },
+    {
+      "role": "noise",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 10,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.3,
+          "backend": "serial"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_serial_m10_e5_b0.3/last.pt",
+      "sha256": "f41c2f14a9f2686e2ddd3e03b84c21a0a729c1b1c55243bb0a389653d583ec75",
+      "validation_accuracy": 0.5425316060558764
+    },
+    {
+      "role": "noise",
+      "spec": {
+        "config": {
+          "seed": 1668,
+          "clients": 10,
+          "epochs": 5,
+          "batch": 32,
+          "lr": 0.05,
+          "scale": 0.6,
+          "backend": "serial"
+        },
+        "rounds": 100,
+        "split_sha256": "5888050e946bc457b53c33753305730a92eb17e8a6162df572e08d81fe70d44e"
+      },
+      "file": "s1668_serial_m10_e5_b0.6/last.pt",
+      "sha256": "bc57d4ea31a00a6842533204c3a371e664a0591da953569a6963e0035b2eca31",
+      "validation_accuracy": 0.45028874668331514
+    }
+  ],
+  "clean_winner": [
+    10,
+    5
+  ],
+  "selected_epochs": {
+    "4": 5,
+    "10": 5
+  },
+  "validation_by_scale": {
+    "0.0": 0.5448727953800531,
+    "0.05": 0.5433120024972686,
+    "0.15": 0.5553301076947089,
+    "0.3": 0.5425316060558764,
+    "0.6": 0.45028874668331514
+  },
+  "utility_tolerance": 0.02,
+  "recommended_scale": 0.3
+}

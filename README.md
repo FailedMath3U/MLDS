@@ -1,5 +1,14 @@
 # MLDS
 
+## Assignment 3
+
+- **[Federated EMNIST code, validation experiments, and reproduction instructions](assignment3/README.md)**
+- [Recorded held-out scores](assignment3/results_100/test.csv)
+
+The selected serial FedAvg model reached 56.20% held-out accuracy after 100
+rounds. The four-client Ray run reached 53.27%. Adding Laplace noise at the
+validation-selected scale of 0.30 gave 55.87% held-out accuracy.
+
 ## Assignment 2
 
 - **[Code, results, models, and reproduction instructions](assignment2/README.md)**

@@ -1,0 +1,181 @@
+[
+  {
+    "check": "One full-batch step versus pooled reference",
+    "expected": 0,
+    "observed": 7.450580596923828e-09,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  {
+    "check": "Equal client weighting breaks reference on unequal shards",
+    "expected": "> 1e-4",
+    "observed": 0.012516353279352188,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Scalar example weighting",
+    "expected": 5.0,
+    "observed": 5.0,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Single participant returns its endpoint",
+    "expected": 0.0,
+    "observed": 0.0,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Reduction ignores completion order",
+    "expected": 0.0,
+    "observed": 0.0,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Output classes and zero support",
+    "expected": [
+      62,
+      [
+        0,
+        0
+      ]
+    ],
+    "observed": [
+      62,
+      [
+        0,
+        0
+      ]
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Reject a writer too small to split",
+    "expected": true,
+    "observed": true,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Partial batches, repeated visits and sample weight",
+    "expected": [
+      10,
+      165,
+      33
+    ],
+    "observed": [
+      10,
+      165,
+      33
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Example versus writer weighting",
+    "expected": [
+      0.1,
+      0.5
+    ],
+    "observed": [
+      0.1,
+      0.5
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Learn synthetic signal on fresh examples",
+    "expected": "\u2265 0.95",
+    "observed": 1.0,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Labels independent of inputs",
+    "expected": "0.46\u20130.54",
+    "observed": 0.5,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Zero learning rate holds weights and metrics for ten rounds",
+    "expected": [
+      0.0,
+      true
+    ],
+    "observed": [
+      0.0,
+      true
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Resume preserves final parameters and metric trajectory",
+    "expected": [
+      0.0,
+      true
+    ],
+    "observed": [
+      0.0,
+      true
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Canvas majority class and correct predictions",
+    "expected": [
+      24,
+      390
+    ],
+    "observed": [
+      24,
+      390
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Canvas train, validation and locally unseen counts",
+    "expected": [
+      25418,
+      6407,
+      435
+    ],
+    "observed": [
+      25418,
+      6407,
+      435
+    ],
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Each original example appears in exactly one writer-local partition",
+    "expected": true,
+    "observed": true,
+    "tolerance": null,
+    "passed": true
+  },
+  {
+    "check": "Development-only file layout gives the same update and scores",
+    "expected": [
+      false,
+      0.0,
+      true
+    ],
+    "observed": [
+      false,
+      0.0,
+      true
+    ],
+    "tolerance": null,
+    "passed": true
+  }
+]

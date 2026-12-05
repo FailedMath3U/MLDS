@@ -1,0 +1,11 @@
+*.npy
+*.npz
+*.pt
+/data/
+/results/
+/figures/
+/figures_*/
+/ASSIGNMENT3_REPORT*.pdf
+/IMPLEMENTATION_PLAN.md
+/report.py
+/report_article.py
