@@ -1,5 +1,12 @@
 # MLDS
 
+## Assignment 4
+
+- **[AutoML code, validation experiments, and reproduction instructions](assignment4/README.md)**
+- [Recorded held-out CNN scores](assignment4/results_cnn/test.csv)
+
+Using `DigitResCNN` with split-isolated normalization, border-matched GPU affine augmentation, and 45-epoch cosine SGD with validation-F1 warmup stopping, both the 12-bit Gray-coded `log2(B)` Genetic Algorithm and `3x1D` per-activation Bayesian Optimization selected `(B=78, RELU)` (`0.9985` validation macro-F1 on `seed=1668`) and tied at `99.90%` held-out test accuracy (`0.9989` macro-F1, `1,048/1,049`). All `28/28` automated validation checks passed, and earlier MLP baseline results and traces remain under `assignment4/results/`.
+
 ## Assignment 3
 
 - **[Federated EMNIST code, validation experiments, and reproduction instructions](assignment3/README.md)**

@@ -1,0 +1,17 @@
+*.npy
+*.npz
+*.pt
+*.db
+*.sqlite
+/data/
+__pycache__/
+*.pyc
+.venv/
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+/figures/
+/figures_*/
+/ASSIGNMENT4_REPORT*

@@ -1,0 +1,53 @@
+{
+  "split_sha256": "35016747cb5b22040514f707b814da354b6a9202be38e70945e9eaa87229797c",
+  "targets": [
+    {
+      "method": "ga",
+      "checkpoint": "ga_final.pt",
+      "checkpoint_sha256": "75f17cee83d4f99ebdbb4c778e1f30a6b19dcb87abe7f64d5c6d0ad7cb44f954",
+      "selected": {
+        "batch_size": 78,
+        "activation": "RELU",
+        "val_f1": 0.9984537760988046,
+        "age": 1,
+        "born_gen": 9,
+        "uid": 60,
+        "gene": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "repaired_act": false
+      },
+      "final_train_f1": 1.0,
+      "epochs_run": 60,
+      "norm_mean": 0.9609702229499817,
+      "norm_std": 0.1668233722448349
+    },
+    {
+      "method": "bo",
+      "checkpoint": "bo_final.pt",
+      "checkpoint_sha256": "2a57e262b2990b8804400d59cfc44cb028a5aa5a8f4896f3707d3ecbfa90a3bb",
+      "selected": {
+        "batch_size": 78,
+        "activation": "RELU",
+        "val_f1": 0.9984537760988046,
+        "best_iter": 22,
+        "log2_batch": 6.278337296555431
+      },
+      "final_train_f1": 1.0,
+      "epochs_run": 60,
+      "norm_mean": 0.9609702229499817,
+      "norm_std": 0.1668233722448349
+    }
+  ]
+}

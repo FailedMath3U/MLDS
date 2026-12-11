@@ -37,3 +37,8 @@ assignment2/**/*.pdf
 !assignment2/**/figures/*.pdf
 assignment2/**/*Report.md
 assignment2/**/Mathematical_Checks.md
+
+# Assignment 4 written reports and compiled figures remain local.
+assignment4/ASSIGNMENT4_REPORT*
+assignment4/figures/
+assignment4/figures_*/

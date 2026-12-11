@@ -1,0 +1,3101 @@
+{
+  "config": {
+    "population_size": 16,
+    "generations": 12,
+    "offspring_per_gen": 4,
+    "crossover_rate": 0.85,
+    "bit_mutation_rate": 0.05,
+    "act_mutation_rate": 0.08,
+    "roulette_floor": 0.02,
+    "seed": 1668
+  },
+  "history": [
+    {
+      "generation": 0,
+      "mean_fitness": 0.7190161627880756,
+      "std_fitness": 0.28617565772453213,
+      "max_fitness": 0.9238380417141532,
+      "min_fitness": 0.020640904806786053,
+      "best": {
+        "uid": 6,
+        "batch_size": 45,
+        "activation": "RELU",
+        "fitness": 0.9238380417141532,
+        "age": 0,
+        "born_gen": 0,
+        "gene": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [],
+      "crossovers": [],
+      "population": [
+        {
+          "uid": 0,
+          "batch_size": 262,
+          "activation": "tanh",
+          "fitness": 0.8718635575427399,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 1,
+          "batch_size": 24,
+          "activation": "sigmoid",
+          "fitness": 0.8567722058947789,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 2,
+          "batch_size": 719,
+          "activation": "RELU",
+          "fitness": 0.7291901929445196,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 3,
+          "batch_size": 626,
+          "activation": "RELU",
+          "fitness": 0.7774342830128863,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 4,
+          "batch_size": 368,
+          "activation": "RELU",
+          "fitness": 0.8425748408671139,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 5,
+          "batch_size": 94,
+          "activation": "tanh",
+          "fitness": 0.9049210212132874,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 6,
+          "batch_size": 45,
+          "activation": "RELU",
+          "fitness": 0.9238380417141532,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 7,
+          "batch_size": 26,
+          "activation": "sigmoid",
+          "fitness": 0.8508335430603561,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 8,
+          "batch_size": 183,
+          "activation": "RELU",
+          "fitness": 0.8799581202786357,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 9,
+          "batch_size": 963,
+          "activation": "RELU",
+          "fitness": 0.5872074503054856,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 10,
+          "batch_size": 66,
+          "activation": "tanh",
+          "fitness": 0.9224793010899592,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 11,
+          "batch_size": 1003,
+          "activation": "sigmoid",
+          "fitness": 0.020640904806786053,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 12,
+          "batch_size": 108,
+          "activation": "tanh",
+          "fitness": 0.9007365638032305,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 13,
+          "batch_size": 72,
+          "activation": "sigmoid",
+          "fitness": 0.5316280415572384,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 14,
+          "batch_size": 186,
+          "activation": "tanh",
+          "fitness": 0.8835396317112519,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 15,
+          "batch_size": 424,
+          "activation": "sigmoid",
+          "fitness": 0.020640904806786053,
+          "age": 0,
+          "born_gen": 0,
+          "parents": null
+        }
+      ]
+    },
+    {
+      "generation": 1,
+      "mean_fitness": 0.8397526493159543,
+      "std_fitness": 0.08639187724880748,
+      "max_fitness": 0.9238380417141532,
+      "min_fitness": 0.5876561410255282,
+      "best": {
+        "uid": 6,
+        "batch_size": 45,
+        "activation": "RELU",
+        "fitness": 0.9238380417141532,
+        "age": 1,
+        "born_gen": 0,
+        "gene": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        9,
+        13,
+        11,
+        15
+      ],
+      "crossovers": [
+        {
+          "p1": 10,
+          "p2": 9,
+          "cut": 10,
+          "c1": 16,
+          "c2": 17
+        },
+        {
+          "p1": 6,
+          "p2": 2,
+          "cut": 3,
+          "c1": 18,
+          "c2": 19
+        }
+      ],
+      "population": [
+        {
+          "uid": 16,
+          "batch_size": 87,
+          "activation": "tanh",
+          "fitness": 0.9093244961913381,
+          "age": 0,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 19,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 0,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 18,
+          "batch_size": 23,
+          "activation": "RELU",
+          "fitness": 0.750164532849627,
+          "age": 0,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 17,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 0,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 6,
+          "batch_size": 45,
+          "activation": "RELU",
+          "fitness": 0.9238380417141532,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 10,
+          "batch_size": 66,
+          "activation": "tanh",
+          "fitness": 0.9224793010899592,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 5,
+          "batch_size": 94,
+          "activation": "tanh",
+          "fitness": 0.9049210212132874,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 12,
+          "batch_size": 108,
+          "activation": "tanh",
+          "fitness": 0.9007365638032305,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 14,
+          "batch_size": 186,
+          "activation": "tanh",
+          "fitness": 0.8835396317112519,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 8,
+          "batch_size": 183,
+          "activation": "RELU",
+          "fitness": 0.8799581202786357,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 0,
+          "batch_size": 262,
+          "activation": "tanh",
+          "fitness": 0.8718635575427399,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 1,
+          "batch_size": 24,
+          "activation": "sigmoid",
+          "fitness": 0.8567722058947789,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 7,
+          "batch_size": 26,
+          "activation": "sigmoid",
+          "fitness": 0.8508335430603561,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 4,
+          "batch_size": 368,
+          "activation": "RELU",
+          "fitness": 0.8425748408671139,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 3,
+          "batch_size": 626,
+          "activation": "RELU",
+          "fitness": 0.7774342830128863,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 2,
+          "batch_size": 719,
+          "activation": "RELU",
+          "fitness": 0.7291901929445196,
+          "age": 1,
+          "born_gen": 0,
+          "parents": null
+        }
+      ]
+    },
+    {
+      "generation": 2,
+      "mean_fitness": 0.862770413862612,
+      "std_fitness": 0.08305439557648644,
+      "max_fitness": 0.9276760362880596,
+      "min_fitness": 0.5876561410255282,
+      "best": {
+        "uid": 21,
+        "batch_size": 61,
+        "activation": "tanh",
+        "fitness": 0.9276760362880596,
+        "age": 0,
+        "born_gen": 2,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        7,
+        4,
+        3,
+        2
+      ],
+      "crossovers": [
+        {
+          "p1": 0,
+          "p2": 5,
+          "cut": 2,
+          "c1": 20,
+          "c2": 21
+        },
+        {
+          "p1": 10,
+          "p2": 7,
+          "cut": 5,
+          "c1": 22,
+          "c2": 23
+        }
+      ],
+      "population": [
+        {
+          "uid": 21,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 0,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 22,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 0,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 20,
+          "batch_size": 174,
+          "activation": "tanh",
+          "fitness": 0.885686985488654,
+          "age": 0,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 23,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 0,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 16,
+          "batch_size": 87,
+          "activation": "tanh",
+          "fitness": 0.9093244961913381,
+          "age": 1,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 19,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 1,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 18,
+          "batch_size": 23,
+          "activation": "RELU",
+          "fitness": 0.750164532849627,
+          "age": 1,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 17,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 1,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 6,
+          "batch_size": 45,
+          "activation": "RELU",
+          "fitness": 0.9238380417141532,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 10,
+          "batch_size": 66,
+          "activation": "tanh",
+          "fitness": 0.9224793010899592,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 5,
+          "batch_size": 94,
+          "activation": "tanh",
+          "fitness": 0.9049210212132874,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 12,
+          "batch_size": 108,
+          "activation": "tanh",
+          "fitness": 0.9007365638032305,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 14,
+          "batch_size": 186,
+          "activation": "tanh",
+          "fitness": 0.8835396317112519,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 8,
+          "batch_size": 183,
+          "activation": "RELU",
+          "fitness": 0.8799581202786357,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 0,
+          "batch_size": 262,
+          "activation": "tanh",
+          "fitness": 0.8718635575427399,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 1,
+          "batch_size": 24,
+          "activation": "sigmoid",
+          "fitness": 0.8567722058947789,
+          "age": 2,
+          "born_gen": 0,
+          "parents": null
+        }
+      ]
+    },
+    {
+      "generation": 3,
+      "mean_fitness": 0.8262326612807444,
+      "std_fitness": 0.1628862809040671,
+      "max_fitness": 0.9276760362880596,
+      "min_fitness": 0.2852770927358303,
+      "best": {
+        "uid": 21,
+        "batch_size": 61,
+        "activation": "tanh",
+        "fitness": 0.9276760362880596,
+        "age": 1,
+        "born_gen": 2,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        14,
+        8,
+        0,
+        1
+      ],
+      "crossovers": [
+        {
+          "p1": 23,
+          "p2": 0,
+          "cut": 10,
+          "c1": 24,
+          "c2": 25
+        },
+        {
+          "p1": 1,
+          "p2": 16,
+          "cut": 1,
+          "c1": 26,
+          "c2": 27
+        }
+      ],
+      "population": [
+        {
+          "uid": 27,
+          "batch_size": 86,
+          "activation": "tanh",
+          "fitness": 0.9090952429479003,
+          "age": 0,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 25,
+          "batch_size": 263,
+          "activation": "tanh",
+          "fitness": 0.8742828305869269,
+          "age": 0,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 24,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 0,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 26,
+          "batch_size": 98,
+          "activation": "sigmoid",
+          "fitness": 0.2852770927358303,
+          "age": 0,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 21,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 1,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 22,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 1,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 20,
+          "batch_size": 174,
+          "activation": "tanh",
+          "fitness": 0.885686985488654,
+          "age": 1,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 23,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 1,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 16,
+          "batch_size": 87,
+          "activation": "tanh",
+          "fitness": 0.9093244961913381,
+          "age": 2,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 19,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 2,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 18,
+          "batch_size": 23,
+          "activation": "RELU",
+          "fitness": 0.750164532849627,
+          "age": 2,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 17,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 2,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 6,
+          "batch_size": 45,
+          "activation": "RELU",
+          "fitness": 0.9238380417141532,
+          "age": 3,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 10,
+          "batch_size": 66,
+          "activation": "tanh",
+          "fitness": 0.9224793010899592,
+          "age": 3,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 5,
+          "batch_size": 94,
+          "activation": "tanh",
+          "fitness": 0.9049210212132874,
+          "age": 3,
+          "born_gen": 0,
+          "parents": null
+        },
+        {
+          "uid": 12,
+          "batch_size": 108,
+          "activation": "tanh",
+          "fitness": 0.9007365638032305,
+          "age": 3,
+          "born_gen": 0,
+          "parents": null
+        }
+      ]
+    },
+    {
+      "generation": 4,
+      "mean_fitness": 0.8207925253817844,
+      "std_fitness": 0.16100873370552082,
+      "max_fitness": 0.9281701672786457,
+      "min_fitness": 0.2852770927358303,
+      "best": {
+        "uid": 29,
+        "batch_size": 57,
+        "activation": "tanh",
+        "fitness": 0.9281701672786457,
+        "age": 0,
+        "born_gen": 4,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "evicted_uids": [
+        6,
+        10,
+        5,
+        12
+      ],
+      "crossovers": [
+        {
+          "p1": 22,
+          "p2": 10,
+          "cut": 6,
+          "c1": 28,
+          "c2": 29
+        },
+        {
+          "p1": 22,
+          "p2": 19,
+          "cut": null,
+          "c1": 30,
+          "c2": 31
+        }
+      ],
+      "population": [
+        {
+          "uid": 29,
+          "batch_size": 57,
+          "activation": "tanh",
+          "fitness": 0.9281701672786457,
+          "age": 0,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 30,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 0,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 28,
+          "batch_size": 244,
+          "activation": "tanh",
+          "fitness": 0.8759269072949426,
+          "age": 0,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 31,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 0,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 27,
+          "batch_size": 86,
+          "activation": "tanh",
+          "fitness": 0.9090952429479003,
+          "age": 1,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 25,
+          "batch_size": 263,
+          "activation": "tanh",
+          "fitness": 0.8742828305869269,
+          "age": 1,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 24,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 1,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 26,
+          "batch_size": 98,
+          "activation": "sigmoid",
+          "fitness": 0.2852770927358303,
+          "age": 1,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 21,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 2,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 22,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 2,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 20,
+          "batch_size": 174,
+          "activation": "tanh",
+          "fitness": 0.885686985488654,
+          "age": 2,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 23,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 2,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 16,
+          "batch_size": 87,
+          "activation": "tanh",
+          "fitness": 0.9093244961913381,
+          "age": 3,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        },
+        {
+          "uid": 19,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 3,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 18,
+          "batch_size": 23,
+          "activation": "RELU",
+          "fitness": 0.750164532849627,
+          "age": 3,
+          "born_gen": 1,
+          "parents": [
+            6,
+            2
+          ]
+        },
+        {
+          "uid": 17,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 3,
+          "born_gen": 1,
+          "parents": [
+            10,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 5,
+      "mean_fitness": 0.8314690611889738,
+      "std_fitness": 0.1614136223824486,
+      "max_fitness": 0.9282249961524128,
+      "min_fitness": 0.2852770927358303,
+      "best": {
+        "uid": 32,
+        "batch_size": 55,
+        "activation": "tanh",
+        "fitness": 0.9282249961524128,
+        "age": 0,
+        "born_gen": 5,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        16,
+        19,
+        18,
+        17
+      ],
+      "crossovers": [
+        {
+          "p1": 29,
+          "p2": 25,
+          "cut": 6,
+          "c1": 32,
+          "c2": 33
+        },
+        {
+          "p1": 20,
+          "p2": 17,
+          "cut": null,
+          "c1": 34,
+          "c2": 35
+        }
+      ],
+      "population": [
+        {
+          "uid": 32,
+          "batch_size": 55,
+          "activation": "tanh",
+          "fitness": 0.9282249961524128,
+          "age": 0,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 34,
+          "batch_size": 169,
+          "activation": "tanh",
+          "fitness": 0.8841807605672998,
+          "age": 0,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 33,
+          "batch_size": 270,
+          "activation": "RELU",
+          "fitness": 0.8626637610921455,
+          "age": 0,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 35,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 0,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 29,
+          "batch_size": 57,
+          "activation": "tanh",
+          "fitness": 0.9281701672786457,
+          "age": 1,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 30,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 1,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 28,
+          "batch_size": 244,
+          "activation": "tanh",
+          "fitness": 0.8759269072949426,
+          "age": 1,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 31,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 1,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 27,
+          "batch_size": 86,
+          "activation": "tanh",
+          "fitness": 0.9090952429479003,
+          "age": 2,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 25,
+          "batch_size": 263,
+          "activation": "tanh",
+          "fitness": 0.8742828305869269,
+          "age": 2,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 24,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 2,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 26,
+          "batch_size": 98,
+          "activation": "sigmoid",
+          "fitness": 0.2852770927358303,
+          "age": 2,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 21,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 3,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 22,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 3,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        },
+        {
+          "uid": 20,
+          "batch_size": 174,
+          "activation": "tanh",
+          "fitness": 0.885686985488654,
+          "age": 3,
+          "born_gen": 2,
+          "parents": [
+            0,
+            5
+          ]
+        },
+        {
+          "uid": 23,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 3,
+          "born_gen": 2,
+          "parents": [
+            10,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 6,
+      "mean_fitness": 0.8307819532180342,
+      "std_fitness": 0.16044562889465064,
+      "max_fitness": 0.9282249961524128,
+      "min_fitness": 0.2852770927358303,
+      "best": {
+        "uid": 32,
+        "batch_size": 55,
+        "activation": "tanh",
+        "fitness": 0.9282249961524128,
+        "age": 1,
+        "born_gen": 5,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        21,
+        22,
+        20,
+        23
+      ],
+      "crossovers": [
+        {
+          "p1": 34,
+          "p2": 25,
+          "cut": 9,
+          "c1": 36,
+          "c2": 37
+        },
+        {
+          "p1": 30,
+          "p2": 33,
+          "cut": null,
+          "c1": 38,
+          "c2": 39
+        }
+      ],
+      "population": [
+        {
+          "uid": 38,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 0,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 36,
+          "batch_size": 170,
+          "activation": "tanh",
+          "fitness": 0.8861994835855953,
+          "age": 0,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 39,
+          "batch_size": 172,
+          "activation": "RELU",
+          "fitness": 0.8817444983915671,
+          "age": 0,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 37,
+          "batch_size": 268,
+          "activation": "tanh",
+          "fitness": 0.8732996201113832,
+          "age": 0,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 32,
+          "batch_size": 55,
+          "activation": "tanh",
+          "fitness": 0.9282249961524128,
+          "age": 1,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 34,
+          "batch_size": 169,
+          "activation": "tanh",
+          "fitness": 0.8841807605672998,
+          "age": 1,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 33,
+          "batch_size": 270,
+          "activation": "RELU",
+          "fitness": 0.8626637610921455,
+          "age": 1,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 35,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 1,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 29,
+          "batch_size": 57,
+          "activation": "tanh",
+          "fitness": 0.9281701672786457,
+          "age": 2,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 30,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 2,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 28,
+          "batch_size": 244,
+          "activation": "tanh",
+          "fitness": 0.8759269072949426,
+          "age": 2,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 31,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 2,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 27,
+          "batch_size": 86,
+          "activation": "tanh",
+          "fitness": 0.9090952429479003,
+          "age": 3,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        },
+        {
+          "uid": 25,
+          "batch_size": 263,
+          "activation": "tanh",
+          "fitness": 0.8742828305869269,
+          "age": 3,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 24,
+          "batch_size": 31,
+          "activation": "sigmoid",
+          "fitness": 0.8388743078468665,
+          "age": 3,
+          "born_gen": 3,
+          "parents": [
+            23,
+            0
+          ]
+        },
+        {
+          "uid": 26,
+          "batch_size": 98,
+          "activation": "sigmoid",
+          "fitness": 0.2852770927358303,
+          "age": 3,
+          "born_gen": 3,
+          "parents": [
+            1,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 7,
+      "mean_fitness": 0.8736185960336642,
+      "std_fitness": 0.07762684423679449,
+      "max_fitness": 0.9282249961524128,
+      "min_fitness": 0.5876561410255282,
+      "best": {
+        "uid": 32,
+        "batch_size": 55,
+        "activation": "tanh",
+        "fitness": 0.9282249961524128,
+        "age": 2,
+        "born_gen": 5,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        27,
+        25,
+        24,
+        26
+      ],
+      "crossovers": [
+        {
+          "p1": 27,
+          "p2": 38,
+          "cut": 4,
+          "c1": 40,
+          "c2": 41
+        },
+        {
+          "p1": 25,
+          "p2": 35,
+          "cut": 7,
+          "c1": 42,
+          "c2": 43
+        }
+      ],
+      "population": [
+        {
+          "uid": 41,
+          "batch_size": 67,
+          "activation": "tanh",
+          "fitness": 0.9197458681098486,
+          "age": 0,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 40,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 0,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 43,
+          "batch_size": 136,
+          "activation": "RELU",
+          "fitness": 0.8902618157289253,
+          "age": 0,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 42,
+          "batch_size": 269,
+          "activation": "tanh",
+          "fitness": 0.872200698296474,
+          "age": 0,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 38,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 1,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 36,
+          "batch_size": 170,
+          "activation": "tanh",
+          "fitness": 0.8861994835855953,
+          "age": 1,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 39,
+          "batch_size": 172,
+          "activation": "RELU",
+          "fitness": 0.8817444983915671,
+          "age": 1,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 37,
+          "batch_size": 268,
+          "activation": "tanh",
+          "fitness": 0.8732996201113832,
+          "age": 1,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 32,
+          "batch_size": 55,
+          "activation": "tanh",
+          "fitness": 0.9282249961524128,
+          "age": 2,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 34,
+          "batch_size": 169,
+          "activation": "tanh",
+          "fitness": 0.8841807605672998,
+          "age": 2,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 33,
+          "batch_size": 270,
+          "activation": "RELU",
+          "fitness": 0.8626637610921455,
+          "age": 2,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 35,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 2,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 29,
+          "batch_size": 57,
+          "activation": "tanh",
+          "fitness": 0.9281701672786457,
+          "age": 3,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 30,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 3,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        },
+        {
+          "uid": 28,
+          "batch_size": 244,
+          "activation": "tanh",
+          "fitness": 0.8759269072949426,
+          "age": 3,
+          "born_gen": 4,
+          "parents": [
+            22,
+            10
+          ]
+        },
+        {
+          "uid": 31,
+          "batch_size": 365,
+          "activation": "RELU",
+          "fitness": 0.8447559158558628,
+          "age": 3,
+          "born_gen": 4,
+          "parents": [
+            22,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 8,
+      "mean_fitness": 0.8165244885058305,
+      "std_fitness": 0.2181489699994364,
+      "max_fitness": 0.9282249961524128,
+      "min_fitness": 0.02361648444070648,
+      "best": {
+        "uid": 32,
+        "batch_size": 55,
+        "activation": "tanh",
+        "fitness": 0.9282249961524128,
+        "age": 3,
+        "born_gen": 5,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        29,
+        30,
+        28,
+        31
+      ],
+      "crossovers": [
+        {
+          "p1": 34,
+          "p2": 33,
+          "cut": 8,
+          "c1": 44,
+          "c2": 45
+        },
+        {
+          "p1": 39,
+          "p2": 36,
+          "cut": 6,
+          "c1": 46,
+          "c2": 47
+        }
+      ],
+      "population": [
+        {
+          "uid": 47,
+          "batch_size": 172,
+          "activation": "tanh",
+          "fitness": 0.885131662200588,
+          "age": 0,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 46,
+          "batch_size": 170,
+          "activation": "RELU",
+          "fitness": 0.8795616762751082,
+          "age": 0,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 45,
+          "batch_size": 257,
+          "activation": "RELU",
+          "fitness": 0.8631172100755269,
+          "age": 0,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 44,
+          "batch_size": 171,
+          "activation": "sigmoid",
+          "fitness": 0.02361648444070648,
+          "age": 0,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 41,
+          "batch_size": 67,
+          "activation": "tanh",
+          "fitness": 0.9197458681098486,
+          "age": 1,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 40,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 1,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 43,
+          "batch_size": 136,
+          "activation": "RELU",
+          "fitness": 0.8902618157289253,
+          "age": 1,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 42,
+          "batch_size": 269,
+          "activation": "tanh",
+          "fitness": 0.872200698296474,
+          "age": 1,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 38,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 2,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 36,
+          "batch_size": 170,
+          "activation": "tanh",
+          "fitness": 0.8861994835855953,
+          "age": 2,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 39,
+          "batch_size": 172,
+          "activation": "RELU",
+          "fitness": 0.8817444983915671,
+          "age": 2,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 37,
+          "batch_size": 268,
+          "activation": "tanh",
+          "fitness": 0.8732996201113832,
+          "age": 2,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 32,
+          "batch_size": 55,
+          "activation": "tanh",
+          "fitness": 0.9282249961524128,
+          "age": 3,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 34,
+          "batch_size": 169,
+          "activation": "tanh",
+          "fitness": 0.8841807605672998,
+          "age": 3,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        },
+        {
+          "uid": 33,
+          "batch_size": 270,
+          "activation": "RELU",
+          "fitness": 0.8626637610921455,
+          "age": 3,
+          "born_gen": 5,
+          "parents": [
+            29,
+            25
+          ]
+        },
+        {
+          "uid": 35,
+          "batch_size": 967,
+          "activation": "RELU",
+          "fitness": 0.5876561410255282,
+          "age": 3,
+          "born_gen": 5,
+          "parents": [
+            20,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 9,
+      "mean_fitness": 0.8342600574628531,
+      "std_fitness": 0.21007295597254363,
+      "max_fitness": 0.9207024059640969,
+      "min_fitness": 0.02361648444070648,
+      "best": {
+        "uid": 48,
+        "batch_size": 55,
+        "activation": "RELU",
+        "fitness": 0.9207024059640969,
+        "age": 0,
+        "born_gen": 9,
+        "gene": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        32,
+        34,
+        33,
+        35
+      ],
+      "crossovers": [
+        {
+          "p1": 38,
+          "p2": 43,
+          "cut": 4,
+          "c1": 48,
+          "c2": 49
+        },
+        {
+          "p1": 40,
+          "p2": 35,
+          "cut": 1,
+          "c1": 50,
+          "c2": 51
+        }
+      ],
+      "population": [
+        {
+          "uid": 48,
+          "batch_size": 55,
+          "activation": "RELU",
+          "fitness": 0.9207024059640969,
+          "age": 0,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 50,
+          "batch_size": 203,
+          "activation": "tanh",
+          "fitness": 0.8814948327182567,
+          "age": 0,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 51,
+          "batch_size": 201,
+          "activation": "RELU",
+          "fitness": 0.8729265344974841,
+          "age": 0,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 49,
+          "batch_size": 208,
+          "activation": "RELU",
+          "fitness": 0.8713709889699125,
+          "age": 0,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 47,
+          "batch_size": 172,
+          "activation": "tanh",
+          "fitness": 0.885131662200588,
+          "age": 1,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 46,
+          "batch_size": 170,
+          "activation": "RELU",
+          "fitness": 0.8795616762751082,
+          "age": 1,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 45,
+          "batch_size": 257,
+          "activation": "RELU",
+          "fitness": 0.8631172100755269,
+          "age": 1,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 44,
+          "batch_size": 171,
+          "activation": "sigmoid",
+          "fitness": 0.02361648444070648,
+          "age": 1,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 41,
+          "batch_size": 67,
+          "activation": "tanh",
+          "fitness": 0.9197458681098486,
+          "age": 2,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 40,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 2,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 43,
+          "batch_size": 136,
+          "activation": "RELU",
+          "fitness": 0.8902618157289253,
+          "age": 2,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 42,
+          "batch_size": 269,
+          "activation": "tanh",
+          "fitness": 0.872200698296474,
+          "age": 2,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 38,
+          "batch_size": 73,
+          "activation": "tanh",
+          "fitness": 0.9160797630078199,
+          "age": 3,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 36,
+          "batch_size": 170,
+          "activation": "tanh",
+          "fitness": 0.8861994835855953,
+          "age": 3,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        },
+        {
+          "uid": 39,
+          "batch_size": 172,
+          "activation": "RELU",
+          "fitness": 0.8817444983915671,
+          "age": 3,
+          "born_gen": 6,
+          "parents": [
+            30,
+            33
+          ]
+        },
+        {
+          "uid": 37,
+          "batch_size": 268,
+          "activation": "tanh",
+          "fitness": 0.8732996201113832,
+          "age": 3,
+          "born_gen": 6,
+          "parents": [
+            34,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 10,
+      "mean_fitness": 0.8352613823390691,
+      "std_fitness": 0.2106172231847021,
+      "max_fitness": 0.9276760362880596,
+      "min_fitness": 0.02361648444070648,
+      "best": {
+        "uid": 52,
+        "batch_size": 61,
+        "activation": "tanh",
+        "fitness": 0.9276760362880596,
+        "age": 0,
+        "born_gen": 10,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        38,
+        36,
+        39,
+        37
+      ],
+      "crossovers": [
+        {
+          "p1": 42,
+          "p2": 42,
+          "cut": 7,
+          "c1": 52,
+          "c2": 53
+        },
+        {
+          "p1": 50,
+          "p2": 49,
+          "cut": 9,
+          "c1": 54,
+          "c2": 55
+        }
+      ],
+      "population": [
+        {
+          "uid": 52,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 0,
+          "born_gen": 10,
+          "parents": [
+            42,
+            42
+          ]
+        },
+        {
+          "uid": 54,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 0,
+          "born_gen": 10,
+          "parents": [
+            50,
+            49
+          ]
+        },
+        {
+          "uid": 55,
+          "batch_size": 207,
+          "activation": "RELU",
+          "fitness": 0.8735060548377427,
+          "age": 0,
+          "born_gen": 10,
+          "parents": [
+            50,
+            49
+          ]
+        },
+        {
+          "uid": 53,
+          "batch_size": 269,
+          "activation": "RELU",
+          "fitness": 0.8614550949576607,
+          "age": 0,
+          "born_gen": 10,
+          "parents": [
+            42,
+            42
+          ]
+        },
+        {
+          "uid": 48,
+          "batch_size": 55,
+          "activation": "RELU",
+          "fitness": 0.9207024059640969,
+          "age": 1,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 50,
+          "batch_size": 203,
+          "activation": "tanh",
+          "fitness": 0.8814948327182567,
+          "age": 1,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 51,
+          "batch_size": 201,
+          "activation": "RELU",
+          "fitness": 0.8729265344974841,
+          "age": 1,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 49,
+          "batch_size": 208,
+          "activation": "RELU",
+          "fitness": 0.8713709889699125,
+          "age": 1,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 47,
+          "batch_size": 172,
+          "activation": "tanh",
+          "fitness": 0.885131662200588,
+          "age": 2,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 46,
+          "batch_size": 170,
+          "activation": "RELU",
+          "fitness": 0.8795616762751082,
+          "age": 2,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 45,
+          "batch_size": 257,
+          "activation": "RELU",
+          "fitness": 0.8631172100755269,
+          "age": 2,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 44,
+          "batch_size": 171,
+          "activation": "sigmoid",
+          "fitness": 0.02361648444070648,
+          "age": 2,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 41,
+          "batch_size": 67,
+          "activation": "tanh",
+          "fitness": 0.9197458681098486,
+          "age": 3,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 40,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 3,
+          "born_gen": 7,
+          "parents": [
+            27,
+            38
+          ]
+        },
+        {
+          "uid": 43,
+          "batch_size": 136,
+          "activation": "RELU",
+          "fitness": 0.8902618157289253,
+          "age": 3,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        },
+        {
+          "uid": 42,
+          "batch_size": 269,
+          "activation": "tanh",
+          "fitness": 0.872200698296474,
+          "age": 3,
+          "born_gen": 7,
+          "parents": [
+            25,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 11,
+      "mean_fitness": 0.8377417442626616,
+      "std_fitness": 0.21135233938415698,
+      "max_fitness": 0.9276760362880596,
+      "min_fitness": 0.02361648444070648,
+      "best": {
+        "uid": 52,
+        "batch_size": 61,
+        "activation": "tanh",
+        "fitness": 0.9276760362880596,
+        "age": 1,
+        "born_gen": 10,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        41,
+        40,
+        43,
+        42
+      ],
+      "crossovers": [
+        {
+          "p1": 52,
+          "p2": 45,
+          "cut": 7,
+          "c1": 56,
+          "c2": 57
+        },
+        {
+          "p1": 52,
+          "p2": 48,
+          "cut": 5,
+          "c1": 58,
+          "c2": 59
+        }
+      ],
+      "population": [
+        {
+          "uid": 58,
+          "batch_size": 62,
+          "activation": "tanh",
+          "fitness": 0.9244750811357844,
+          "age": 0,
+          "born_gen": 11,
+          "parents": [
+            52,
+            48
+          ]
+        },
+        {
+          "uid": 56,
+          "batch_size": 64,
+          "activation": "tanh",
+          "fitness": 0.9222839647206915,
+          "age": 0,
+          "born_gen": 11,
+          "parents": [
+            52,
+            45
+          ]
+        },
+        {
+          "uid": 59,
+          "batch_size": 103,
+          "activation": "RELU",
+          "fitness": 0.8999758194928188,
+          "age": 0,
+          "born_gen": 11,
+          "parents": [
+            52,
+            48
+          ]
+        },
+        {
+          "uid": 57,
+          "batch_size": 152,
+          "activation": "RELU",
+          "fitness": 0.8858666845957907,
+          "age": 0,
+          "born_gen": 11,
+          "parents": [
+            52,
+            45
+          ]
+        },
+        {
+          "uid": 52,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 1,
+          "born_gen": 10,
+          "parents": [
+            42,
+            42
+          ]
+        },
+        {
+          "uid": 54,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 1,
+          "born_gen": 10,
+          "parents": [
+            50,
+            49
+          ]
+        },
+        {
+          "uid": 55,
+          "batch_size": 207,
+          "activation": "RELU",
+          "fitness": 0.8735060548377427,
+          "age": 1,
+          "born_gen": 10,
+          "parents": [
+            50,
+            49
+          ]
+        },
+        {
+          "uid": 53,
+          "batch_size": 269,
+          "activation": "RELU",
+          "fitness": 0.8614550949576607,
+          "age": 1,
+          "born_gen": 10,
+          "parents": [
+            42,
+            42
+          ]
+        },
+        {
+          "uid": 48,
+          "batch_size": 55,
+          "activation": "RELU",
+          "fitness": 0.9207024059640969,
+          "age": 2,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 50,
+          "batch_size": 203,
+          "activation": "tanh",
+          "fitness": 0.8814948327182567,
+          "age": 2,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 51,
+          "batch_size": 201,
+          "activation": "RELU",
+          "fitness": 0.8729265344974841,
+          "age": 2,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 49,
+          "batch_size": 208,
+          "activation": "RELU",
+          "fitness": 0.8713709889699125,
+          "age": 2,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 47,
+          "batch_size": 172,
+          "activation": "tanh",
+          "fitness": 0.885131662200588,
+          "age": 3,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 46,
+          "batch_size": 170,
+          "activation": "RELU",
+          "fitness": 0.8795616762751082,
+          "age": 3,
+          "born_gen": 8,
+          "parents": [
+            39,
+            36
+          ]
+        },
+        {
+          "uid": 45,
+          "batch_size": 257,
+          "activation": "RELU",
+          "fitness": 0.8631172100755269,
+          "age": 3,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        },
+        {
+          "uid": 44,
+          "batch_size": 171,
+          "activation": "sigmoid",
+          "fitness": 0.02361648444070648,
+          "age": 3,
+          "born_gen": 8,
+          "parents": [
+            34,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "generation": 12,
+      "mean_fitness": 0.893829327523171,
+      "std_fitness": 0.021201524000453238,
+      "max_fitness": 0.9276760362880596,
+      "min_fitness": 0.8614550949576607,
+      "best": {
+        "uid": 52,
+        "batch_size": 61,
+        "activation": "tanh",
+        "fitness": 0.9276760362880596,
+        "age": 2,
+        "born_gen": 10,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "evicted_uids": [
+        47,
+        46,
+        45,
+        44
+      ],
+      "crossovers": [
+        {
+          "p1": 57,
+          "p2": 47,
+          "cut": 2,
+          "c1": 60,
+          "c2": 61
+        },
+        {
+          "p1": 59,
+          "p2": 49,
+          "cut": 9,
+          "c1": 62,
+          "c2": 63
+        }
+      ],
+      "population": [
+        {
+          "uid": 62,
+          "batch_size": 102,
+          "activation": "RELU",
+          "fitness": 0.9021863652560074,
+          "age": 0,
+          "born_gen": 12,
+          "parents": [
+            59,
+            49
+          ]
+        },
+        {
+          "uid": 61,
+          "batch_size": 152,
+          "activation": "tanh",
+          "fitness": 0.8913914466747634,
+          "age": 0,
+          "born_gen": 12,
+          "parents": [
+            57,
+            47
+          ]
+        },
+        {
+          "uid": 60,
+          "batch_size": 172,
+          "activation": "RELU",
+          "fitness": 0.8817444983915671,
+          "age": 0,
+          "born_gen": 12,
+          "parents": [
+            57,
+            47
+          ]
+        },
+        {
+          "uid": 63,
+          "batch_size": 207,
+          "activation": "RELU",
+          "fitness": 0.8735060548377427,
+          "age": 0,
+          "born_gen": 12,
+          "parents": [
+            59,
+            49
+          ]
+        },
+        {
+          "uid": 58,
+          "batch_size": 62,
+          "activation": "tanh",
+          "fitness": 0.9244750811357844,
+          "age": 1,
+          "born_gen": 11,
+          "parents": [
+            52,
+            48
+          ]
+        },
+        {
+          "uid": 56,
+          "batch_size": 64,
+          "activation": "tanh",
+          "fitness": 0.9222839647206915,
+          "age": 1,
+          "born_gen": 11,
+          "parents": [
+            52,
+            45
+          ]
+        },
+        {
+          "uid": 59,
+          "batch_size": 103,
+          "activation": "RELU",
+          "fitness": 0.8999758194928188,
+          "age": 1,
+          "born_gen": 11,
+          "parents": [
+            52,
+            48
+          ]
+        },
+        {
+          "uid": 57,
+          "batch_size": 152,
+          "activation": "RELU",
+          "fitness": 0.8858666845957907,
+          "age": 1,
+          "born_gen": 11,
+          "parents": [
+            52,
+            45
+          ]
+        },
+        {
+          "uid": 52,
+          "batch_size": 61,
+          "activation": "tanh",
+          "fitness": 0.9276760362880596,
+          "age": 2,
+          "born_gen": 10,
+          "parents": [
+            42,
+            42
+          ]
+        },
+        {
+          "uid": 54,
+          "batch_size": 81,
+          "activation": "tanh",
+          "fitness": 0.9107073770323577,
+          "age": 2,
+          "born_gen": 10,
+          "parents": [
+            50,
+            49
+          ]
+        },
+        {
+          "uid": 55,
+          "batch_size": 207,
+          "activation": "RELU",
+          "fitness": 0.8735060548377427,
+          "age": 2,
+          "born_gen": 10,
+          "parents": [
+            50,
+            49
+          ]
+        },
+        {
+          "uid": 53,
+          "batch_size": 269,
+          "activation": "RELU",
+          "fitness": 0.8614550949576607,
+          "age": 2,
+          "born_gen": 10,
+          "parents": [
+            42,
+            42
+          ]
+        },
+        {
+          "uid": 48,
+          "batch_size": 55,
+          "activation": "RELU",
+          "fitness": 0.9207024059640969,
+          "age": 3,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        },
+        {
+          "uid": 50,
+          "batch_size": 203,
+          "activation": "tanh",
+          "fitness": 0.8814948327182567,
+          "age": 3,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 51,
+          "batch_size": 201,
+          "activation": "RELU",
+          "fitness": 0.8729265344974841,
+          "age": 3,
+          "born_gen": 9,
+          "parents": [
+            40,
+            35
+          ]
+        },
+        {
+          "uid": 49,
+          "batch_size": 208,
+          "activation": "RELU",
+          "fitness": 0.8713709889699125,
+          "age": 3,
+          "born_gen": 9,
+          "parents": [
+            38,
+            43
+          ]
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "batch_size": 61,
+    "activation": "tanh",
+    "val_f1": 0.9276760362880596,
+    "age": 2,
+    "born_gen": 10,
+    "uid": 52,
+    "gene": [
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  "total_individuals_created": 64,
+  "evaluator": {
+    "total_queries": 64,
+    "unique_evaluations": 55,
+    "cache_hits": 9,
+    "compute_seconds": 213.43225884716958,
+    "config": {
+      "arch": "mlp",
+      "lr": 0.01,
+      "momentum": 0.9,
+      "max_epochs": 35,
+      "min_epochs": 20,
+      "patience": 0,
+      "tol": 0.0002,
+      "use_cosine": true,
+      "seed": 1668,
+      "num_classes": 10,
+      "allow_unbounded_batch": false
+    }
+  },
+  "environment": {
+    "host": "mlds-deepdish3",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.12.6",
+    "numpy": "2.5.3",
+    "torch": "2.14.0+cu130",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 2080 Ti",
+    "gpu_capability": [
+      7,
+      5
+    ]
+  },
+  "split_sha256": "35016747cb5b22040514f707b814da354b6a9202be38e70945e9eaa87229797c"
+}

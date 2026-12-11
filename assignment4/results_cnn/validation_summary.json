@@ -1,0 +1,538 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "suite": "metrics",
+      "check": "Macro-F1 parity vs scikit-learn (20 random cases)",
+      "expected": "< 1e-12",
+      "observed": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "metrics",
+      "check": "PyTorch tensor macro-F1 parity vs NumPy",
+      "expected": "< 1e-12",
+      "observed": 2.7755575615628914e-17,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "metrics",
+      "check": "Majority collapse penalizes macro-F1 despite 90% accuracy (2-class)",
+      "expected": 0.473684,
+      "observed": 0.473684,
+      "passed": true,
+      "detail": "Classes 2..9 have zero support (TP=FP=FN=0) and evaluate cleanly to 0.0 without NaN"
+    },
+    {
+      "suite": "metrics",
+      "check": "Stratified 80/20 split exact per-class counts and disjointness",
+      "expected": {
+        "train_per_class": 20,
+        "val_per_class": 5,
+        "disjoint": true
+      },
+      "observed": {
+        "train_unique": [
+          20
+        ],
+        "val_unique": [
+          5
+        ],
+        "disjoint": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "metrics",
+      "check": "EMNIST digits stratified split ratio error and class imbalance audit",
+      "expected": {
+        "max_ratio_err": "< 0.002",
+        "min_class_count": 819,
+        "max_class_count": 1094
+      },
+      "observed": {
+        "max_ratio_err": 0.000446,
+        "imbalance_ratio": 1.336
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "12-bit Gray-coded log2 batch decoding covers [16, 1024] with d_H=1 adjacency and monotonicity",
+      "expected": {
+        "in_bounds": true,
+        "endpoints": [
+          16,
+          1024
+        ],
+        "monotone": true,
+        "gray_adj": true,
+        "roundtrip": true
+      },
+      "observed": {
+        "in_bounds": true,
+        "endpoints": [
+          16,
+          1024
+        ],
+        "monotone": true,
+        "gray_adj": true,
+        "roundtrip": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "2-bit state 11 repairs uniformly (1/3 each, eliminating 2:1:1 mod3 RELU skew) and clamps bounds",
+      "expected": {
+        "unif_fracs": "~0.333 each",
+        "mod3_counts": {
+          "RELU": 2,
+          "sigmoid": 1,
+          "tanh": 1
+        },
+        "clamped": [
+          [
+            16,
+            "RELU"
+          ],
+          [
+            256,
+            "RELU"
+          ]
+        ]
+      },
+      "observed": {
+        "unif_fracs": {
+          "RELU": 0.3268,
+          "sigmoid": 0.3294,
+          "tanh": 0.3438
+        },
+        "mod3_counts": {
+          "RELU": 2,
+          "sigmoid": 1,
+          "tanh": 1
+        },
+        "clamped": [
+          [
+            16,
+            "RELU",
+            false
+          ],
+          [
+            256,
+            "RELU",
+            true
+          ]
+        ]
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Proportional roulette clusters near-uniform on f in [0.96, 0.99] vs linear scaling",
+      "expected": {
+        "fallback": "uniform",
+        "prop_ratio": "< 1.05",
+        "lin_ratio": "> 20.0"
+      },
+      "observed": {
+        "equal_ok": true,
+        "zero_ok": true,
+        "prop_ratio": 1.0312,
+        "lin_ratio": 51.0
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Empirical roulette proportions match theory (30,000 draws)",
+      "expected": "< 0.012",
+      "observed": 0.00087,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Staggered age-based survival keeps N=12 with exact +1 age steps and eviction tracking",
+      "expected": {
+        "init_ages_0_to_11": true,
+        "strict_age_step": true
+      },
+      "observed": {
+        "init_ages_0_to_11": true,
+        "strict_age_step": true,
+        "global_best_aged_out": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Linear-scaled GA selection+crossover concentrates population above drift & proportional roulette (10 seeds)",
+      "expected": "GA_pop_mean > gen0 + 0.03, > Drift_pop_mean + 0.03, > Prop_pop_mean + 0.03, and GA_final > Prop_final",
+      "observed": {
+        "ga_final": 1.00394,
+        "drift_final": 0.98014,
+        "prop_final": 0.98723,
+        "ga_pop_mean": "0.8535->0.9396",
+        "drift_pop_mean": 0.8621,
+        "prop_pop_mean": 0.8668
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Crossover length<2 guard returns intact parents",
+      "expected": null,
+      "observed": null,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "BO per_act_1d, 1-hot argmax & scalar2d boundaries clamp safely",
+      "expected": true,
+      "observed": [
+        [
+          16,
+          "RELU"
+        ],
+        [
+          1024,
+          "tanh"
+        ],
+        [
+          32,
+          "RELU"
+        ],
+        [
+          1024,
+          "tanh"
+        ]
+      ],
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "Planted optimum recovery (Landscape_A: B=192, tanh)",
+      "expected": {
+        "ga_10seed_hits": ">= 6/10",
+        "bo_act": "tanh",
+        "bo_log2_err": "<= 0.45"
+      },
+      "observed": {
+        "ga_hits": "9/10",
+        "ga_med_err": 0.011,
+        "bo": {
+          "B": 192,
+          "act": "tanh",
+          "log2_err": 0.0
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "Planted optimum recovery (Landscape_B_flipped: B=48, sigmoid)",
+      "expected": {
+        "ga_10seed_hits": ">= 6/10",
+        "bo_act": "sigmoid",
+        "bo_log2_err": "<= 0.45"
+      },
+      "observed": {
+        "ga_hits": "6/10",
+        "ga_med_err": 0.062,
+        "bo": {
+          "B": 48,
+          "act": "sigmoid",
+          "log2_err": 0.0
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "Flat/duplicate 3x1D GP observations complete without Cholesky LinAlgError",
+      "expected": 0.9,
+      "observed": 0.9,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "3x1D GPs prevent 4D Matern length-scale collapse across w_i=w_j cliffs and cut posterior RMSE",
+      "expected": "ls_4d < 0.15, min(ls_1d) > 0.30, rmse_1d < rmse_4d",
+      "observed": {
+        "ls_4d": 1e-05,
+        "ls_1d": {
+          "RELU": 1.1537,
+          "sigmoid": 2.247,
+          "tanh": 0.66
+        },
+        "rmse_4d": 0.1746,
+        "rmse_1d": 0.0235
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "1-hot encoding reduces ordinal cross-activation leakage onto unsampled sigmoid(B=32)",
+      "expected": "leak_4d < leak_2d",
+      "observed": {
+        "scalar2d_pred": 0.9796,
+        "onehot_pred": 0.8285
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Deterministic evaluation, persistent SQLite hit, and cache bypass parity",
+      "expected": true,
+      "observed": {
+        "val_f1": 0.98717,
+        "hit": true,
+        "bypass_fresh": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Strict train-only normalization and pre-norm background-matched border padding ((1-mu)/sigma > 0)",
+      "expected": {
+        "train_mu": 0.961004,
+        "white_bg_z": 0.2339,
+        "dark_ink_z": -5.76406
+      },
+      "observed": {
+        "bundle_mu": 0.961004,
+        "corner_mean": 0.2339,
+        "corner_min": 0.2339
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "BatchNorm trailing 1-sample batch merge (n=100, B=99) completes cleanly",
+      "expected": true,
+      "observed": {
+        "epochs": 2,
+        "f1": 0.0519
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Full-batch B=1024 on n=250 matches pooled reference gradient step",
+      "expected": "< 1e-6",
+      "observed": 1.1920928955078125e-07,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Separable 10-class synthetic task macro-F1",
+      "expected": ">= 0.98",
+      "observed": 1.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Randomly permuted labels stay near chance (<= 0.14)",
+      "expected": "<= 0.14",
+      "observed": 0.0535,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Warmup floor (min_epochs=12) + val-F1 early stopping restores best val-F1 checkpoint cleanly",
+      "expected": ">= 18 ep run, >= 0.99 & restored >= final",
+      "observed": {
+        "epochs_run": 18,
+        "best_epoch": 16,
+        "restored": 0.9964
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Warmup + val-F1 convergence gate rescues sigmoid vs premature val-loss stop (B=64)",
+      "expected": "warmup epochs >= 35 and val_f1(warmup) > val_f1(legacy) + 0.50",
+      "observed": {
+        "legacy": {
+          "ep": 10,
+          "val_f1": 0.2342
+        },
+        "warmup": {
+          "ep": 45,
+          "val_f1": 0.9957
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Short-budget SGD favors B=32 >> B=1024 while converged lifting raises B=1024 sharply",
+      "expected": "short(32)-short(1024) > 0.10 and long(1024) > short(1024) + 0.10",
+      "observed": {
+        "short": {
+          "16": 0.9893,
+          "32": 0.9851,
+          "64": 0.9743,
+          "256": 0.9291,
+          "1024": 0.2377
+        },
+        "long": {
+          "16": 0.9952,
+          "32": 0.9963,
+          "64": 0.9957,
+          "256": 0.9915,
+          "1024": 0.9795
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "First-layer gradient norm differs across activations (sigmoid attenuated)",
+      "expected": "grad(sigmoid) < grad(RELU) and grad(sigmoid) < grad(tanh)",
+      "observed": {
+        "RELU": 0.319452,
+        "sigmoid": 0.053428,
+        "tanh": 0.543592
+      },
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "details": {
+    "metrics": {
+      "max_sklearn_diff": 0.0,
+      "max_torch_diff": 2.7755575615628914e-17,
+      "real_split": {
+        "total_dev": 9517,
+        "train_count": 7614,
+        "val_count": 1903,
+        "max_ratio_err": 0.00044593088071351317,
+        "imbalance_ratio": 1.3357753357753357
+      }
+    },
+    "ga": {
+      "max_roulette_err": 0.0008666666666666684,
+      "prop_cluster_ratio": 1.03125,
+      "linear_cluster_ratio": 50.999999999999986,
+      "ga_5seed_mean": 1.0039423694603364,
+      "drift_5seed_mean": 0.9801359802270511
+    },
+    "bo": {
+      "Landscape_A": {
+        "target": {
+          "B": 192,
+          "act": "tanh"
+        },
+        "ga": {
+          "batch_size": 194,
+          "activation": "tanh",
+          "hits_of_10": 9,
+          "median_log2_err": 0.011222439006448148
+        },
+        "bo": {
+          "batch_size": 192,
+          "activation": "tanh",
+          "val_f1": 0.96,
+          "best_iter": 16,
+          "log2_batch": 7.581444960243434
+        }
+      },
+      "Landscape_B_flipped": {
+        "target": {
+          "B": 48,
+          "act": "sigmoid"
+        },
+        "ga": {
+          "batch_size": 45,
+          "activation": "sigmoid",
+          "hits_of_10": 6,
+          "median_log2_err": 0.061741526717499884
+        },
+        "bo": {
+          "batch_size": 48,
+          "activation": "sigmoid",
+          "val_f1": 0.96,
+          "best_iter": 14,
+          "log2_batch": 5.595053376437154
+        }
+      },
+      "surrogate_4d_vs_3x1d": {
+        "ls_4d": 9.999999999999997e-06,
+        "ls_1d": {
+          "RELU": 1.1536984319911314,
+          "sigmoid": 2.2470183323353314,
+          "tanh": 0.659966543336479
+        },
+        "rmse_4d": 0.17456276378021643,
+        "rmse_1d": 0.023492427296386342
+      },
+      "leakage_check": {
+        "scalar2d_pred": 0.9796484458604535,
+        "onehot_pred": 0.8285031488017924
+      }
+    },
+    "ml": {
+      "max_param_gap": 1.1920928955078125e-07,
+      "synthetic_val_f1": 1.0,
+      "random_labels_val_f1": 0.05353228200662076,
+      "early_stop": {
+        "epochs_run": 18,
+        "best_epoch": 16,
+        "restored_val_f1": 0.9963537608573724
+      },
+      "sigmoid_warmup_rescue": {
+        "legacy_epochs": 10,
+        "legacy_val_f1": 0.23421941177180008,
+        "warmup_epochs": 45,
+        "warmup_val_f1": 0.9956735285996902
+      },
+      "short_budget_curve": {
+        "16": 0.989346166489085,
+        "32": 0.9850910022183744,
+        "64": 0.9743013349559049,
+        "256": 0.9290770802615376,
+        "1024": 0.23765277136500662
+      },
+      "long_budget_curve": {
+        "16": 0.9951617824678349,
+        "32": 0.9963281611138252,
+        "64": 0.9957311485910267,
+        "256": 0.9914670951324592,
+        "1024": 0.9795285047465004
+      },
+      "epoch1_grad_norms": {
+        "RELU": 0.3194519579410553,
+        "sigmoid": 0.05342836305499077,
+        "tanh": 0.543592095375061
+      }
+    }
+  }
+}

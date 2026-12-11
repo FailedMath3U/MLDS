@@ -1,0 +1,431 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "suite": "metrics",
+      "check": "Macro-F1 parity vs scikit-learn (20 random cases)",
+      "expected": "< 1e-12",
+      "observed": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "metrics",
+      "check": "PyTorch tensor macro-F1 parity vs NumPy",
+      "expected": "< 1e-12",
+      "observed": 2.7755575615628914e-17,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "metrics",
+      "check": "Majority collapse penalizes macro-F1 despite 90% accuracy (2-class)",
+      "expected": 0.473684,
+      "observed": 0.473684,
+      "passed": true,
+      "detail": "Classes 2..9 have zero support (TP=FP=FN=0) and evaluate cleanly to 0.0 without NaN"
+    },
+    {
+      "suite": "metrics",
+      "check": "Stratified 80/20 split exact per-class counts and disjointness",
+      "expected": {
+        "train_per_class": 20,
+        "val_per_class": 5,
+        "disjoint": true
+      },
+      "observed": {
+        "train_unique": [
+          20
+        ],
+        "val_unique": [
+          5
+        ],
+        "disjoint": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "metrics",
+      "check": "EMNIST digits stratified split ratio error across all 10 classes",
+      "expected": "< 0.002",
+      "observed": 0.000446,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Exhaustive 10-bit log2-Gray encoding covers [16, 1024] (exact [16..140]) with 1-bit adjacency",
+      "expected": {
+        "in_bounds": true,
+        "endpoints": true,
+        "dense_16_140": true,
+        "roundtrip": true,
+        "gray_adj": true
+      },
+      "observed": {
+        "in_bounds": true,
+        "endpoints": true,
+        "dense_16_140": true,
+        "roundtrip": true,
+        "gray_adj": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Corrupted gene indices clamp within valid domain without error",
+      "expected": true,
+      "observed": {
+        "low": [
+          256,
+          "RELU"
+        ],
+        "high": [
+          256,
+          "tanh"
+        ]
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Roulette uniform fallback on equal/zero fitnesses",
+      "expected": true,
+      "observed": [
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      ],
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Empirical roulette proportions match theory (30,000 draws)",
+      "expected": "< 0.012",
+      "observed": 0.00262,
+      "passed": true,
+      "detail": "expected=[0.0, 0.1429, 0.8571] observed=[0.0, 0.1402, 0.8598]"
+    },
+    {
+      "suite": "ga",
+      "check": "Age-based survivor lifespan <= 3 and exact +1 age increment per generation",
+      "expected": {
+        "max_age": 3,
+        "strict_increment": true
+      },
+      "observed": {
+        "max_age": 3,
+        "strict_increment": true
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "GA selection+crossover beats uniform-drift control and improves population mean (5 seeds)",
+      "expected": "GA_final > Drift_final and GA_mean_final > GA_mean_gen0",
+      "observed": {
+        "ga_final_mean": 0.97404,
+        "drift_final_mean": 0.93487,
+        "ga_pop_mean_gen0": 0.81765,
+        "ga_pop_mean_final": 0.93233
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ga",
+      "check": "Crossover length<2 guard returns intact parents",
+      "expected": null,
+      "observed": null,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "BO endpoint decoding handles act_code=3.0 and B bounds safely",
+      "expected": true,
+      "observed": [
+        [
+          16,
+          "RELU"
+        ],
+        [
+          1024,
+          "tanh"
+        ],
+        [
+          16,
+          "RELU"
+        ],
+        [
+          1024,
+          "tanh"
+        ]
+      ],
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "Planted optimum recovery (Landscape_A: B=192, tanh)",
+      "expected": {
+        "act": "tanh",
+        "log2_err": "<= 0.45"
+      },
+      "observed": {
+        "ga": {
+          "B": 186,
+          "act": "tanh",
+          "f1": 0.9586,
+          "log2_err": 0.046
+        },
+        "bo": {
+          "B": 192,
+          "act": "tanh",
+          "f1": 0.96,
+          "log2_err": 0.0
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "Planted optimum recovery (Landscape_B_flipped: B=48, sigmoid)",
+      "expected": {
+        "act": "sigmoid",
+        "log2_err": "<= 0.45"
+      },
+      "observed": {
+        "ga": {
+          "B": 48,
+          "act": "sigmoid",
+          "f1": 0.96,
+          "log2_err": 0.0
+        },
+        "bo": {
+          "B": 48,
+          "act": "sigmoid",
+          "f1": 0.96,
+          "log2_err": 0.0
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "bo",
+      "check": "Flat/duplicate GP observations complete without Cholesky LinAlgError",
+      "expected": 0.9,
+      "observed": 0.9,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Deterministic candidate evaluation and cache parity",
+      "expected": true,
+      "observed": 0.83802,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Full-batch B=1024 on n=250 matches pooled reference gradient step",
+      "expected": "< 1e-6",
+      "observed": 3.725290298461914e-09,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Separable 10-class synthetic task macro-F1",
+      "expected": ">= 0.98",
+      "observed": 1.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Randomly permuted labels stay near chance (~0.10 or collapse <= 0.14)",
+      "expected": "<= 0.14",
+      "observed": 0.0206,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "Short-budget SGD favors B=32 >> B=1024; convergence lifts B=1024 while B=32 > B=16",
+      "expected": "short_gap > 0.15 and long_1024 > short_1024 + 0.10 and long_32 > long_16",
+      "observed": {
+        "short_curve": {
+          "16": 0.1525,
+          "32": 0.7313,
+          "64": 0.6592,
+          "256": 0.177,
+          "1024": 0.0206
+        },
+        "long_curve": {
+          "16": 0.744,
+          "32": 0.9303,
+          "64": 0.9209,
+          "256": 0.8632,
+          "1024": 0.5905
+        }
+      },
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "suite": "ml",
+      "check": "First-layer gradient norm differs cleanly across activations (sigmoid attenuated)",
+      "expected": "grad(sigmoid) < grad(RELU) and grad(sigmoid) < grad(tanh)",
+      "observed": {
+        "RELU": 0.635897,
+        "sigmoid": 0.106605,
+        "tanh": 1.120776
+      },
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "details": {
+    "metrics": {
+      "max_sklearn_diff": 0.0,
+      "max_torch_diff": 2.7755575615628914e-17,
+      "real_split": {
+        "total_dev": 9517,
+        "train_count": 7614,
+        "val_count": 1903,
+        "max_ratio_err": 0.00044593088071351317
+      }
+    },
+    "ga": {
+      "max_roulette_err": 0.002623809523809556,
+      "empirical_probs": [
+        0.0,
+        0.14023333333333332,
+        0.8597666666666667
+      ],
+      "expected_probs": [
+        0.0,
+        0.14285714285714288,
+        0.8571428571428572
+      ],
+      "max_age_seen": 3,
+      "ga_5seed_mean": 0.9740372596626438,
+      "drift_5seed_mean": 0.9348728052031035,
+      "ga_pop_mean_gen0": 0.8176507507099335,
+      "ga_pop_mean_final": 0.9323331510321186
+    },
+    "bo": {
+      "Landscape_A": {
+        "target": {
+          "B": 192,
+          "act": "tanh"
+        },
+        "ga": {
+          "batch_size": 186,
+          "activation": "tanh",
+          "val_f1": 0.9585580901076036,
+          "age": 1,
+          "born_gen": 11,
+          "uid": 58,
+          "gene": [
+            2,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "bo": {
+          "batch_size": 192,
+          "activation": "tanh",
+          "val_f1": 0.96,
+          "best_iter": 22,
+          "act_code": 2.868168445885744,
+          "log2_batch": 7.585008302375035
+        }
+      },
+      "Landscape_B_flipped": {
+        "target": {
+          "B": 48,
+          "act": "sigmoid"
+        },
+        "ga": {
+          "batch_size": 48,
+          "activation": "sigmoid",
+          "val_f1": 0.96,
+          "age": 0,
+          "born_gen": 12,
+          "uid": 60,
+          "gene": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "bo": {
+          "batch_size": 48,
+          "activation": "sigmoid",
+          "val_f1": 0.96,
+          "best_iter": 19,
+          "act_code": 1.580430423427643,
+          "log2_batch": 5.575183904169894
+        }
+      }
+    },
+    "ml": {
+      "max_param_gap": 3.725290298461914e-09,
+      "synthetic_val_f1": 1.0,
+      "random_labels_val_f1": 0.020640904806786053,
+      "short_budget_curve": {
+        "16": 0.152509203995422,
+        "32": 0.7312530532942841,
+        "64": 0.6591624810153315,
+        "256": 0.17697795467655292,
+        "1024": 0.020640904806786053
+      },
+      "long_budget_curve": {
+        "16": 0.7440104219119175,
+        "32": 0.9302846837175753,
+        "64": 0.9209495484469916,
+        "256": 0.8631599594457651,
+        "1024": 0.5905382695151188
+      },
+      "epoch1_grad_norms": {
+        "RELU": 0.6358967423439026,
+        "sigmoid": 0.10660457611083984,
+        "tanh": 1.1207764148712158
+      }
+    }
+  }
+}

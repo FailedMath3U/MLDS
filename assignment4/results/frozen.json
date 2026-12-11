@@ -1,0 +1,48 @@
+{
+  "split_sha256": "35016747cb5b22040514f707b814da354b6a9202be38e70945e9eaa87229797c",
+  "targets": [
+    {
+      "method": "ga",
+      "checkpoint": "ga_final.pt",
+      "checkpoint_sha256": "31542cd8db05980690e73c4f189cf6c277669d32a4c02f789134d18da0b81c44",
+      "selected": {
+        "batch_size": 61,
+        "activation": "tanh",
+        "val_f1": 0.9276760362880596,
+        "age": 2,
+        "born_gen": 10,
+        "uid": 52,
+        "gene": [
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "final_train_f1": 0.9370410157134702,
+      "epochs_run": 35
+    },
+    {
+      "method": "bo",
+      "checkpoint": "bo_final.pt",
+      "checkpoint_sha256": "95c40860857162f01ad61b4b644e2b7ceaa6a41d0c550e6dcd305e961393faf4",
+      "selected": {
+        "batch_size": 28,
+        "activation": "tanh",
+        "val_f1": 0.9432146347212994,
+        "best_iter": 11,
+        "act_code": 3.0,
+        "log2_batch": 4.7846563160379265
+      },
+      "final_train_f1": 0.9663646536354584,
+      "epochs_run": 35
+    }
+  ]
+}
